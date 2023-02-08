@@ -23,3 +23,8 @@ Players can see on a map local QR codes that other players have scanned.
 | Zachary Zhang | yiyang21 |
 | Yihui Yu      | yihui10  |
 | Chloe Yu      | qianrui4 |
+
+
+
+# **Meeting Notes**
+
