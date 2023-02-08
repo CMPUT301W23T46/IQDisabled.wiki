@@ -40,6 +40,11 @@ Project Part 1
 
 Project Part 2
 
+* [Product Backlog](null)
+* [User interface mockups](null)
+* [CRC cards](null)
+
+
 
 
 
