@@ -13,5 +13,5 @@
 
 * (Later in the course, project documentation will be done using the GitHub wiki.)
 
-[Project 1](https://github.com/CMPUT301W23T46/IQDisabled/blob/production/doc/team.txt)
+* [Project 1](https://github.com/CMPUT301W23T46/IQDisabled/blob/production/doc/team.txt)
 
