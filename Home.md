@@ -30,3 +30,7 @@ Players can see on a map local QR codes that other players have scanned.
 
 [Feburary 7th Meeting Notes](https://github.com/CMPUT301W23T46/IQDisabled/wiki/February-7-(First-official-meeting))
 
+
+# **Project Parts**
+
+
