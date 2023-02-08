@@ -1,6 +1,6 @@
 Welcome to the IQDisabled wiki!
 
-**Project Description**
+# **Project Description**
 
 We are designing a mobile application that allows players to hunt for the coolest QR codes that score the most points. Players will run around scanning QR codes, barcodes, etc. trying to find barcodes and QR codes that give them the most points.
 
@@ -14,7 +14,7 @@ Players can see on a map local QR codes that other players have scanned.
 
 
 
-**Group Members**
+# **Group Members**
 | Name          | CCID     |
 |---------------|----------|
 | TianKuan Wang | tiankuan |
