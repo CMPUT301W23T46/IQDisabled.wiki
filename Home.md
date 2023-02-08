@@ -1,6 +1,7 @@
 Welcome to the IQDisabled wiki!
 
 **Project Description**
+
 We are designing a mobile application that allows players to hunt for the coolest QR codes that score the most points. Players will run around scanning QR codes, barcodes, etc. trying to find barcodes and QR codes that give them the most points.
 
 QR codes and barcodes (scannable codes) will be hashed and the hashes they produce will be analyzed and scored. A QR code that has certain properties like repeated nibbles or bytes (hex digits) will have a higher score than a QR code that does not.
