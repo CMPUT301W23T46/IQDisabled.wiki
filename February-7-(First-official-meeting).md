@@ -1,9 +1,11 @@
 Feb. 7th meeting
 1.Product backlog
 (issue (different functionality), description, who’s working on what, story points, which story will be implemented during part 3, risk estimate (based on how certain you can do it))
+
 2.User interface mockups
 representation about what your app will look like
 story board -> flow
+
 3.CRC cards
 
 Post on github wiki, make sure everything is on github
