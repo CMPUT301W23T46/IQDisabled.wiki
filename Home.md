@@ -33,6 +33,12 @@ Players can see on a map local QR codes that other players have scanned.
 
 # **Project Parts**
 
-[Project Part 1](https://github.com/CMPUT301W23T46/IQDisabled/wiki/Project-Part-1)
+Project Part 1
+[Team](https://github.com/CMPUT301W23T46/IQDisabled/wiki/Project-Part-1)
+
+
+Project Part 2
+
+
 
 
