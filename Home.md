@@ -16,12 +16,12 @@ Players can see on a map local QR codes that other players have scanned.
 
 # **Team Members**
 
-[Team Members](https://github.com/CMPUT301W23T46/IQDisabled/wiki/Team-Members)
+* [Team Members](https://github.com/CMPUT301W23T46/IQDisabled/wiki/Team-Members)
 
 
 # **Meeting Notes**
 
-[Feburary 7th Meeting Notes](https://github.com/CMPUT301W23T46/IQDisabled/wiki/February-7-(First-official-meeting))
+* [Feburary 7th Meeting Notes](https://github.com/CMPUT301W23T46/IQDisabled/wiki/February-7-(First-official-meeting))
 
 
 # **Project Parts**
