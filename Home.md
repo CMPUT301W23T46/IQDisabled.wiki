@@ -40,7 +40,7 @@ Project Part 1
 
 Project Part 2
 
-* [Product Backlog](NothingHere)
+* [Product Backlog](https://github.com/CMPUT301W23T46/IQDisabled/wiki/Project-Part-2-Backlog)
 * [User interface mockups](NothingHere)
 * [CRC cards](NothingHere)
 
