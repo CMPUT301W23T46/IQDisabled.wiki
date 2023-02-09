@@ -8,7 +8,7 @@
 | Chloe Yu      | qianrui4 |
 
 
-![d9dff7e2f7ea0a2216e990825067915](https://user-images.githubusercontent.com/114263341/217738284-0fde19c5-ea52-4ee3-935b-9599afb3dfce.jpg)
+![](https://user-images.githubusercontent.com/114263341/217738284-0fde19c5-ea52-4ee3-935b-9599afb3dfce.jpg =500x500)
 
 
 
