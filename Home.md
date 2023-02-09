@@ -14,16 +14,9 @@ Players can see on a map local QR codes that other players have scanned.
 
 
 
-# **Group Members**
-| Name          | CCID     |
-|---------------|----------|
-| TianKuan Wang | tiankuan |
-| Fuxian Zhang  | fuxian   |
-| Yile Ma       | yile     |
-| Zachary Zhang | yiyang21 |
-| Yihui Yu      | yihui10  |
-| Chloe Yu      | qianrui4 |
+# **Team Members**
 
+[Team Members](https://github.com/CMPUT301W23T46/IQDisabled/wiki/Team-Members)
 
 
 # **Meeting Notes**
