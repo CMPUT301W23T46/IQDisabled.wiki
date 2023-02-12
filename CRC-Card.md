@@ -91,7 +91,6 @@
 |---|---|
 |1.Apply for camera usage permission.|StoreLocal|
 |2.Allow user to take a picture of their code|QRCode|
-||QRCode|
 
 
 # Class: CameraActivity
