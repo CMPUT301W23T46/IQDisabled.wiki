@@ -19,12 +19,15 @@
 |---|---|
 |1. Generate the hash code of the QRCode.| QRCode |
 |2. Fetch the hash code of the QRCode. | LocalStore |
+|3. Generate the hash code of the geolocation. ||
+
 
 # Class: Scoring
 | Responsibility  | Collaborator  |
 |---|---|
 |1. Give a score of the hash code based on the QRCode and its hash code provided.| HashGenerator |
 || QRCode |
+
 
 # Class: VisualRep
 | Responsibility  | Collaborator  |
@@ -58,12 +61,20 @@
 |4. Store the picture (QRCode) Player takes.||
 
 
+# Class: Authenticate
+| Responsibility  | Collaborator  |
+|---|---|
+|1. Check whether there's a token already stored locally. | LocalStore |
+|2. Generate a token and store it on the local computer the first time a user signs up. | QRCode |
+|3. Get access to the token and determine whether it is verified. ||
+|4. Check and return whether it's the first time for someone to log in. ||
+
 # Class: Player
 | Responsibility  | Collaborator  |
 |---|---|
-|1. Check if this is the first time this user log in. |QRCode|
-|2. Provide sign up page if the player is logging in this app for the first time. |PlayerDBActivity|
-|3.Access and check the token stored locally on the phone and compare with the token in the database.   ||
+|1. Check if this is the first time this user log in. | QRCode |
+|2. Provide sign-up page if the player is logging in this app for the first time. |PlayerDBActivity|
+|3. Access and check the token stored locally on the phone and compare with the token in the database.   ||
 |4. Store the username of this player |    |
 |5. Store the contact info for this player  | |
 |6. Retrieve the player’s username and its contact info   ||
@@ -85,6 +96,7 @@
 |4. Store the username of this player |    |
 |5. Present the QRCode and its info in the fragment  | |
 |6. Dismiss one QRCode   ||
+
 
 # Class: QRCodeLocationSeries
 | Responsibility  | Collaborator  |
@@ -123,6 +135,47 @@
 |1. Allow Player to adjust the picture of QRCode just took|Camera|
 
 
+# Class: WelcomeFragment
+| Responsibility | Collaborator |
+|---|---|
+|1. Display and inflate the welcome view. | Authenticate |
+|2. Show the sign-up fragment if it's the first time logging in. | SignUpFragment |
 
 
+# Class: SignUpFragment
+| Responsibility | Collaborator |
+|---|---|
+|1. Provide input field for the player to sign up as a user. | WelcomeFragment |
+|2. Call hash generator to generate sensitive information about the user into hash code. | HashGenerator |
+|3. Call LocalStore to store the hash code locally. | LocalStore |
+
+
+# Class: HomeFragment
+| Responsibility | Collaborator |
+|---|---|
+|1. Show the homepage of the app. | QRCode |
+|2. Give the user options to view the QRCodes. | WelcomeFragment |
+
+
+# Class: ViewQRCodeFragment
+| Responsibility | Collaborator |
+|---|---|
+|1. Show the QRCodes and their info. | QRCodeDBActivity |
+|2. Allow editing and deletion of the QRCodes. | QRCode |
+|3. Allow | VisualRep |
+
+
+# Class: ContactFragment
+| Responsibility | Collaborator |
+|---|---|
+|1. Fetch the friends of this player. | PlayerDBActivity |
+|2. Allow users to see each friend's profile. | Player |
+|3. Fetch the QRCodes by other friends. ||
+
+
+# Class: ProfileFragment
+| Responsibility | Collaborator |
+|---|---|
+|1. Show the information of the player. |Player|
+|2. |ContactFragment|
 
