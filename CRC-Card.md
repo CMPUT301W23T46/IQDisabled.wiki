@@ -20,6 +20,19 @@
 |1. Generate the hash code of the QRCode.| QRCode |
 |2. Fetch the hash code of the QRCode. | LocalStore |
 
+# Class: Scoring
+| Responsibility  | Collaborator  |
+|---|---|
+|1. Give a score of the hash code based on the QRCode and its hash code provided.| HashGenerator |
+|| QRCode |
+
+# Class: VisualRep
+| Responsibility  | Collaborator  |
+|---|---|
+|1. Give a visual representation based on the QRCode and its hash code provided| HashGenerator |
+|| QRCode |
+
+
 # Class: QRCodeSeries
 | Responsibility  | Collaborator  |
 |---|---|
