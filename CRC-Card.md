@@ -173,9 +173,38 @@
 |3. Fetch the QRCodes by other friends. ||
 
 
+# Class: SearchFragment
+| Responsibility | Collaborator |
+|---|---|
+|1. Allow user to search by QRCode | Player |
+|2. Allow user to search for player | QRCode |
+|| QRCodeSeries |
+
+
 # Class: ProfileFragment
 | Responsibility | Collaborator |
 |---|---|
-|1. Show the information of the player. |Player|
-|2. |ContactFragment|
+|1. Show the information of the player. | Player |
+||ContactFragment|
 
+
+# Class: HighScorePage
+| Responsibility | Collaborator |
+|---|---|
+|1. Show the highest score ranking of all players. | QRCodeSeries |
+|2. Allow user to select and see highest score of all friends. | Player |
+
+
+# Class: MapFragment
+| Responsibility | Collaborator |
+|---|---|
+|1. Show the map and show the nearby users on the map. | Map |
+|2. Allow player to click on the nearby user and see their score and profile. | QRCode |
+|| QRCodeSeries |
+
+
+# Class: QRCodeCollectionFragment
+| Responsibility | Collaborator |
+|---|---|
+|1. Show the collection of QRCodes | QRCode |
+|2. Allow user to see the details of each QRCode ||
