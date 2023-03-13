@@ -1,5 +1,5 @@
 ### User stories are distributed on the kanban board
-*[Kanban board](https://github.com/orgs/CMPUT301W23T46/projects/1/views/1)
+* [Kanban board](https://github.com/orgs/CMPUT301W23T46/projects/1/views/1)
 
 
 ### Week of February 20th
