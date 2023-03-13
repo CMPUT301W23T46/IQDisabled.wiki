@@ -1,32 +1,51 @@
-# Story Board Screen Descriptions
-<img width="1500" alt="截屏2023-02-11 22 57 16" src="https://user-images.githubusercontent.com/95528940/218295451-172d9164-9eca-4b9f-99ca-7b375e6017de.png">
-<img width="1500" alt="截屏2023-02-11 22 58 05" src="https://user-images.githubusercontent.com/95528940/218295484-010495c6-3478-4ed6-acd1-352c45ef9be5.png">
-<img width="1500" alt="截屏2023-02-11 22 59 33" src="https://user-images.githubusercontent.com/95528940/218295524-9224918e-8c32-41cd-89c0-5d8e81e0f60d.png">
+
+
+<img width="1500" alt="截屏2023-03-13 15 20 36" src="https://user-images.githubusercontent.com/95528940/224835417-a91892b7-18f6-48cb-ad20-65598cf806bf.png">
+<img width="1500" alt="截屏2023-03-13 15 20 51" src="https://user-images.githubusercontent.com/95528940/224835426-ed3eb763-7d5a-4e79-89eb-6471b2b3d3a1.png">
+<img width="1500" alt="截屏2023-03-13 15 21 08" src="https://user-images.githubusercontent.com/95528940/224835379-11a2cc68-9aa7-4e35-bdf6-361536ba47f8.png">
+
 
 # Story Board
 ### Sign in or Sign up
-<img width="1400" alt="截屏2023-02-11 23 04 45" src="https://user-images.githubusercontent.com/95528940/218295720-1e8f740e-d59d-4289-bcd9-91d03819203b.png">
+<img width="990" alt="截屏2023-03-13 15 23 50" src="https://user-images.githubusercontent.com/95528940/224836547-2c2e04e0-a8c8-4860-8da1-47a8934d67f5.png">
+
+
 
 ### Search and Add Friends
-<img width="1311" alt="截屏2023-02-11 23 08 16" src="https://user-images.githubusercontent.com/95528940/218295847-28116d45-8026-4494-afc9-0681d05eb3c9.png">
+<img width="990" alt="截屏2023-03-13 15 24 32" src="https://user-images.githubusercontent.com/95528940/224836561-f96fd3c7-19b8-43eb-b776-7dd94d434ff0.png">
+
+
 
 ### View game-wide high scores of all players
-<img width="800" alt="截屏2023-02-11 23 10 22" src="https://user-images.githubusercontent.com/95528940/218295926-778b9626-eac2-47a6-9035-ff5447ac2b30.png">
+<img width="988" alt="截屏2023-03-13 15 31 59" src="https://user-images.githubusercontent.com/95528940/224837089-71e88483-a6ca-48c8-a65a-f959ec06f6f6.png">
+
+
+
 
 ### View QR codes
-<img width="1300" alt="截屏2023-02-11 23 11 50" src="https://user-images.githubusercontent.com/95528940/218295968-eb473d38-b5e2-41b0-92ec-3e9386c36144.png">
+<img width="990" alt="截屏2023-03-13 15 26 00" src="https://user-images.githubusercontent.com/95528940/224837116-2061b103-4b13-4551-8c6d-3dbda9b0a6bf.png">
+
 
 ### Friends’ information
-<img width="1370" alt="截屏2023-02-11 23 12 46" src="https://user-images.githubusercontent.com/95528940/218296003-9ff4cb21-046f-4ae9-bf85-dc94f99cb4a9.png">
+<img width="990" alt="截屏2023-03-13 15 26 23" src="https://user-images.githubusercontent.com/95528940/224837274-47b00a0f-7c87-49aa-a155-1bd8d9108822.png">
+
+
+
 
 ### Add new QRcodes
-<img width="1399" alt="截屏2023-02-11 23 14 03" src="https://user-images.githubusercontent.com/95528940/218296070-bbb15e1d-5bf1-4b29-bca9-4d63290dacc6.png">
+<img width="925" alt="截屏2023-03-13 15 26 39" src="https://user-images.githubusercontent.com/95528940/224837335-6183a979-0a5c-4516-a848-64f67911b9f1.png">
+
+
+
 
 ### View Location of QRcodes
-<img width="700" alt="截屏2023-02-11 23 14 39" src="https://user-images.githubusercontent.com/95528940/218296110-9b899c43-e714-483a-a5bf-30e1d43c51c0.png">
+<img width="700" alt="截屏2023-03-13 15 34 19" src="https://user-images.githubusercontent.com/95528940/224837400-4c6f25cf-4ad6-4b7a-9bd8-ec5307dee8cb.png">
+
+
 
 ### View self profile
-<img width="450" alt="截屏2023-02-11 23 14 47" src="https://user-images.githubusercontent.com/95528940/218296124-76f194ad-037a-41ef-b218-fedd495d8291.png">
+<img width="250" alt="截屏2023-03-13 15 34 41" src="https://user-images.githubusercontent.com/95528940/224837435-d090da73-0b6f-4f67-931a-283bd3361b5e.png">
+
 
 
 
