@@ -40,7 +40,7 @@ Project Part 2
 
 Project Part 3
 * [UML diagram](https://github.com/CMPUT301W23T46/IQDisabled/wiki/UML-Diagram)
-* [Product backlog(updated)](https://github.com/CMPUT301W23T46/IQDisabled/wiki/UML-Diagram)
+* [Product backlog(updated)](https://github.com/orgs/CMPUT301W23T46/projects/1)
 
 
 
