@@ -3,7 +3,7 @@
 
 
 ### Week of February 20th
-*Distribute and Assign tasks to each group member
+* Distribute and Assign tasks to each group member
 
 ### Week of February 27th
 * Started the project
