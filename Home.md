@@ -50,7 +50,7 @@ Project Part 3
 Project Part 4
 * [UML diagram](https://github.com/CMPUT301W23T46/IQDisabled/wiki/Final-UML-Page)
 * [Product backlog(updated)](https://github.com/orgs/CMPUT301W23T46/projects/1)
-* [User interface mockups(updated)](https://github.com/CMPUT301W23T46/IQDisabled/wiki/User-Interface-Mockups)
+* [User interface mockups(updated)](https://github.com/CMPUT301W23T46/IQDisabled/wiki/User-Interface-Mockups%EF%BC%88updated%EF%BC%89)
 * [Sprint planning and Reviews](https://github.com/CMPUT301W23T46/IQDisabled/wiki/Sprint-Planning-and-Reviews)
 
 
