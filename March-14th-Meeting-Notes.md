@@ -1,0 +1,6 @@
+- finish more UI parts
+- optimize database parts, map, scan
+- delete password part
+- Build basic structure for some classes
+- ask more questions about databse
+- check userstorys we finished
