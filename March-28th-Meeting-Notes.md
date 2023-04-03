@@ -1,0 +1,5 @@
+- optimize some classes
+- developing 7 more userstories at the same time
+- debug some problems
+- Mason showed us more about using gihub 
+- Mason showed us how to run test with coverage
