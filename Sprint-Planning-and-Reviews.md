@@ -32,6 +32,15 @@
 * Updated user interface mock-up page
 * Code documentation
 
+### Week of March 27th
+* completed all user stories
+
+### Week of April 3rd
+* Intent test and unit test
+* Complete final UML Diagram
+* Updated user interface mock-up page
+* Code documentation
+
 
 
 
