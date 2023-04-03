@@ -1,0 +1,4 @@
+- only finish map, scan, and login(login for first time, but no need for the second time)
+- learn github
+- confused about how to use databse
+- no need for login, delete login part, especially the password part
